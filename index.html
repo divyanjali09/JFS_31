@@ -3,9 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sample Paytm Navbar</title>
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(23, 194, 137);
+            padding: 0 40px;
+            height: 70px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Logo */
+        .logo{
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Navigation links */
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links li a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .nav-links li a:hover{
+            color: #000;
+        }
+
+        /* User Actions (Login/Icons) */
+        .user-actions a{
+            margin-left: 15px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .user-actions a:hover{
+            color: #000;
+        }
+    </style>
 </head>
 <body>
-cgchgfv
+    <nav class="navbar">
+        <!-- Logo -->
+        <div class="logo">Paytm</div>
+
+        <!-- Nav Links -->
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contacts</a></li>
+            <li><a href="#">Services</a></li>
+        </ul>
+
+        <!-- User Actions -->
+        <div class="user-actions">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#">Login / SignUp</a>
+        </div>
+    </nav>
+
+    <section style="padding:50px; text-align:center;">
+        <h1>Welcome to Sample Paytm Website</h1>
+        <p>This is just a demo page with a working navbar.</p>
+    </section>
 </body>
 </html>
